@@ -1,0 +1,13 @@
+{
+  "type": "music",
+  "domain": "ytdlp",
+  "name": "yt-dlp",
+  "description": "Play audio from YouTube, SoundCloud, Bandcamp, and 1000+ other sites supported by yt-dlp.",
+  "codeowners": ["@jcdietrich"],
+  "requirements": [
+    "yt-dlp[default]>=2024.1.0"
+  ],
+  "documentation": "https://github.com/yt-dlp/yt-dlp#supported-sites",
+  "multi_instance": false,
+  "icon": "mdi-youtube"
+}
